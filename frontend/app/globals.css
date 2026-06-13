@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --mint:     #37F4B5;
+  --teal:     #014751;
+  --dark:     #021F21;
+  --ice:      #E6FEFF;
+  --warning:  #F4C137;
+  --critical: #F44137;
+  --muted:    #0A3B40;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  background-color: #021F21;
+  color: #E6FEFF;
+  font-family: 'JetBrains Mono', monospace;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: #021F21;
+}
+::-webkit-scrollbar-thumb {
+  background: #014751;
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #37F4B5;
+}
+
+/* Recharts overrides */
+.recharts-cartesian-grid-horizontal line,
+.recharts-cartesian-grid-vertical line {
+  stroke: #0A3B40;
+}
+
+.recharts-text {
+  fill: #E6FEFF;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+}
+
+.recharts-tooltip-wrapper {
+  outline: none;
+}
